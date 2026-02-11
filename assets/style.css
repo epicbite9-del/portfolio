@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
+.glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+.gradient-text { background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero-gradient { background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent), radial-gradient(circle at bottom left, rgba(139, 92, 246, 0.1), transparent); }
+.nav-link { position: relative; transition: 0.3s; }
+.nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -4px; left: 0; background: #3b82f6; transition: 0.3s; }
+.nav-link:hover::after { width: 100%; }
+.card-hover:hover { transform: translateY(-10px) scale(1.02); }
+
+/* X-Twitter Icon Fix */
+.fa-x-twitter { 
+    color: white !important; /* Force icon to be white */
+    font-size: 1.2rem;
+}
+.bg-black { background-color: #000 !important; }
